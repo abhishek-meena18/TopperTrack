@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1456d9">
+  <title>TopperTrack | Coaching Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <section id="auth-screen" class="auth-wrap">
+      <div class="auth-card">
+        <div class="brand-mark">T</div>
+        <h1>TopperTrack</h1>
+        <p class="muted">Your journey. Your progress. Your success.</p>
+        <div class="tabs">
+          <button class="tab active" id="login-tab">Login</button>
+          <button class="tab" id="signup-tab">Create account</button>
+        </div>
+        <form id="auth-form">
+          <label id="name-label" class="hidden">Full name</label>
+          <input id="full-name" class="hidden" type="text" placeholder="Your full name" autocomplete="name">
+          <label>Email address</label>
+          <input id="email" type="email" placeholder="you@example.com" required autocomplete="email">
+          <label>Password</label>
+          <input id="password" type="password" placeholder="At least 6 characters" required minlength="6" autocomplete="current-password">
+          <button class="primary-btn full" id="auth-submit" type="submit">Login</button>
+        </form>
+        <p id="auth-message" class="message"></p>
+        <p class="tiny muted">New accounts are created with the Student role. Admin and Controller access must be granted securely by the project owner.</p>
+      </div>
+    </section>
+
+    <section id="dashboard" class="hidden">
+      <aside class="sidebar" id="sidebar">
+        <div class="side-brand"><span class="brand-mark small">T</span><b>TopperTrack</b></div>
+        <div class="user-mini"><div class="avatar" id="avatar">S</div><div><b id="side-name">Student</b><small id="side-role">Student</small></div></div>
+        <nav id="side-nav"></nav>
+        <button id="logout-btn" class="logout-btn">↪ Log out</button>
+      </aside>
+      <main class="main-area">
+        <header class="topbar">
+          <button id="menu-btn" class="menu-btn" aria-label="Toggle menu">☰</button>
+          <div><span class="eyebrow">LEARNING MANAGEMENT</span><h2 id="page-title">Overview</h2></div>
+          <div class="top-user" id="top-user">TT</div>
+        </header>
+        <div id="page-content" class="content"></div>
+      </main>
+    </section>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
